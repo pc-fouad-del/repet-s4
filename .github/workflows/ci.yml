@@ -31,7 +31,7 @@ jobs:
       - run: python -m maintai.dataset         # 5. les données et le modèle
       - run: python -m maintai.train
       - run: python -m pytest                  # 6. les tests : un seul échec et la CI est rouge
-      - uses: actions/upload-artifact@v5       # 7. le modèle produit, téléchargeable depuis la page du run
+      - uses: actions/upload-artifact@v6       # 7. le modèle produit, téléchargeable depuis la page du run
         with:
           name: maintai-modele
           path: |
